@@ -24,7 +24,7 @@
     "overpass-api",
     "data-visualisation"
   ],
-  "author": "Research Newman",
+  "author": "James Williams",
   "license": "MIT",
   "dependencies": {
     "@emotion/react": "^11.13.5",
@@ -73,10 +73,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/research-newman/osm-platial-regions.git"
+    "url": "git+https://github.com/jwilliamsresearch/PlaceCrafter.git"
   },
   "bugs": {
-    "url": "https://github.com/research-newman/osm-platial-regions/issues"
+    "url": "https://github.com/jwilliamsresearch/PlaceCrafter/issues"
   },
-  "homepage": "https://github.com/research-newman/osm-platial-regions#readme"
+  "homepage": "https://github.com/jwilliamsresearch/PlaceCrafter"
 }
