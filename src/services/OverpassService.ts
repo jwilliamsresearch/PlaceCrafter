@@ -80,7 +80,7 @@ export class OverpassService {
       (
         ${queryParts.join('\n        ')}
       );
-      out centre meta;
+      out center meta;
     `;
 
     return query;
